@@ -30,7 +30,7 @@ def vscodium(c):
     c.outline()
 
 
-@icon('cursor', ['co.anysphere.cursor', 'cursor-ai', 'cursor-bin'], 'dev', 'Cursor')
+@icon('cursor', ['omarchy-agent-cursor-agent', 'org.omarchy.cursor-agent', 'co.anysphere.cursor', 'cursor-ai', 'cursor-bin'], 'dev', 'Cursor')
 def cursor(c):
     # isometric cube; a white arrow-facet cuts across the top
     c.poly([(16, 2.5), (28, 9), (28, 23), (16, 29.5), (4, 23), (4, 9)], 's')

@@ -563,7 +563,7 @@ def chatglm(c):
     c.outline()
 
 
-@icon('hailuo', ['minimax', 'hailuo-ai', 'minimax-desktop', 'com.minimax.hailuo', 'minimax-agent'], 'ai',
+@icon('hailuo', ['omarchy-agent-mcode', 'org.omarchy.mcode', 'minimax', 'hailuo-ai', 'minimax-desktop', 'com.minimax.hailuo', 'minimax-agent'], 'ai',
       'MiniMax Hailuo')
 def hailuo(c):
     # a conch shell (海螺)

@@ -451,7 +451,7 @@ def mistral(c):
     c.outline()
 
 
-@icon('grok', ['grok-webapp', 'grok-desktop', 'xai-grok', 'grok.com', 'grok-bin'], AI, 'Grok')
+@icon('grok', ['omarchy-agent-grok', 'org.omarchy.grok', 'grok-webapp', 'grok-desktop', 'xai-grok', 'grok.com', 'grok-bin'], AI, 'Grok')
 def grok(c):
     c.circle(16, 16, 13, 'k')
     c.bevel(['k'], dark=False)
@@ -486,7 +486,7 @@ def huggingface(c):
     c.outline()
 
 
-@icon('qwen', ['tongyi-qianwen', 'com.alibaba.tongyi', 'qwen-chat', 'qwen-webapp', 'chat.qwen.ai', 'tongyi', 'qwen-desktop'], AI, 'Qwen')
+@icon('qwen', ['omarchy-agent-qwen', 'org.omarchy.qwen', 'tongyi-qianwen', 'com.alibaba.tongyi', 'qwen-chat', 'qwen-webapp', 'chat.qwen.ai', 'tongyi', 'qwen-desktop'], AI, 'Qwen')
 def qwen(c):
     # hexagonal knot: hex ring with a twisted gap
     pts = [(16 + 13 * math.cos(math.radians(a)), 16 + 13 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
@@ -509,7 +509,7 @@ def kimi(c):
     c.outline()
 
 
-@icon('meta-ai', ['meta-ai-webapp', 'meta.ai', 'meta-ai-desktop'], AI, 'Meta AI')
+@icon('meta-ai', ['omarchy-agent-muse', 'org.omarchy.muse', 'meta-ai-webapp', 'meta.ai', 'meta-ai-desktop'], AI, 'Meta AI')
 def meta_ai(c):
     c.circle(16, 16, 13, 'B')
     c.circle(16, 16, 8, 'M')
@@ -584,7 +584,7 @@ def localai(c):
     c.outline()
 
 
-@icon('crush', ['charm-crush', 'crush-bin', 'crush-cli'], AI, 'Crush')
+@icon('crush', ['omarchy-agent-crush', 'org.omarchy.crush', 'charm-crush', 'crush-bin', 'crush-cli'], AI, 'Crush')
 def crush(c):
     # Charm's heart-shaped crush
     c.circle(10, 11, 7, 'P')

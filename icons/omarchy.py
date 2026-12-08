@@ -83,7 +83,7 @@ def nautilus(c):
     c.outline()
 
 
-@icon('foot', ['foot-server', 'footclient', 'utilities-terminal', 'terminal', 'org.gnome.Terminal',
+@icon('foot', ['omarchy-terminal', 'foot-server', 'footclient', 'utilities-terminal', 'terminal', 'org.gnome.Terminal',
                'org.gnome.Console', 'kgx', 'xterm'], 'omarchy', 'Terminal')
 def foot(c):
     # chunky CRT with a stand

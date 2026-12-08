@@ -58,7 +58,7 @@ def f1mv(c):
     c.outline()
 
 
-@icon('herdr-gpui', ['herdr', 'so.pen.herdr-gpui', 'Herdr'], 'dev', 'Herdr')
+@icon('herdr-gpui', ['herdr-app', 'herdr', 'so.pen.herdr-gpui', 'Herdr'], 'dev', 'Herdr')
 def herdr(c):
     # ram's head (a herder's flock) on a cream disc
     c.circle(16, 16, 13, 'W')
@@ -418,4 +418,223 @@ def uu_remote_linux(c):
         .WW.......
         WW........
     """)
+    c.outline()
+
+
+# ---- #11: edneymatias (Omarchy 4.6 RC1 apps)
+
+@icon('omarchy-agent-agy', ['org.omarchy.agy', 'antigravity', 'google-antigravity'], 'ai', 'Antigravity')
+def agy(c):
+    # a blue arch, flared at the feet like the Antigravity mark
+    def bell(top, bot, w0, w1, p, col):
+        for y in range(top, bot + 1):
+            t = (y - top) / (bot - top)
+            h = w0 + (w1 - w0) * t ** p
+            c.hline(int(round(15.5 - h)), int(round(15.5 + h)), y, col)
+    c.ellipse(15.5, 12, 7, 8, 'B')
+    bell(12, 27, 7, 12.5, 2.2, 'B')
+    c.ellipse(15.5, 15, 2.5, 5, '.')
+    bell(15, 28, 2.5, 6.5, 2.0, '.')
+    c.bevel(['B'])
+    c.outline()
+
+
+@icon('omarchy-agent-freebuff', ['org.omarchy.freebuff', 'freebuff', 'codebuff'], 'ai', 'Freebuff')
+def freebuff(c):
+    # blue rounded square with a dark blocky F
+    c.rrect(3, 4, 28, 27, 'B', 4)
+    c.bevel(['B'])
+    c.rect(9, 9, 22, 12, 'k')
+    c.rect(9, 9, 12, 22, 'k')
+    c.rect(13, 16, 19, 19, 'k')
+    c.outline()
+
+
+@icon('omarchy-agent-kilo', ['org.omarchy.kilo', 'kilo', 'kilocode', 'kilo-code'], 'ai', 'Kilo')
+def kilo(c):
+    # blue frame around blocky pixel glyphs
+    c.rect(3, 3, 28, 28, 'B')
+    c.rect(6, 6, 25, 25, 'k')
+    c.bevel(['B'])
+    c.text(9, 8, 'K1', 'b', font=3, scale=2)
+    c.hline(9, 22, 21, 'B')
+    c.hline(9, 16, 23, 'B')
+    c.outline()
+
+
+@icon('omarchy-agent-ori', ['org.omarchy.ori', 'ori'], 'ai', 'Ori')
+def ori(c):
+    # a fat blue "O" whose tail kicks out to the lower right
+    c.ellipse(14, 14, 11, 10, 'B')
+    c.ellipse(13, 14, 5, 4, '.')
+    c.poly([(14, 20), (28, 16), (28, 27), (22, 27)], 'B')
+    c.bevel(['B'])
+    c.outline()
+
+
+@icon('omarchy-agent-pi', ['org.omarchy.pi', 'pi-agent', 'pi-coding-agent'], 'ai', 'Pi')
+def pi_agent(c):
+    # blue stacked blocks forming a pixel "P" with a foot
+    c.rect(3, 3, 28, 10, 'B')
+    c.rect(3, 11, 10, 28, 'B')
+    c.rect(18, 11, 28, 18, 'B')
+    c.rect(21, 19, 28, 28, 'B')
+    c.bevel(['B'])
+    c.outline()
+
+
+@icon('omarchy-browser', ['Omarchy Browser'], 'omarchy', 'Browser')
+def omarchy_browser(c):
+    # blue globe: meridians, and a lilac band along the equator
+    c.circle(16, 16, 13, 'B')
+    c.bevel(['B'])
+    c.ellipse(16, 16, 6, 13, '6')
+    c.ellipse(16, 16, 4, 12, 'B')
+    c.vline(16, 4, 27, '6')
+    c.rect(4, 14, 27, 17, 'm')
+    c.hline(5, 26, 17, 'M')
+    c.outline()
+
+
+@icon('omarchy-game-vibes', ['Game Vibes', 'game-vibes', 'omarchy-games-vibes'], 'games', 'Game Vibes')
+def game_vibes(c):
+    # dark handheld: speaker slits, a blue screen with an invader, purple keys
+    c.rrect(5, 3, 26, 28, 'k', 3)
+    c.hline(9, 22, 6, 's')
+    c.hline(9, 22, 8, 's')
+    c.rect(8, 10, 23, 19, 'B')
+    c.hline(8, 23, 10, 'b')
+    c.sprite(10, 11, """
+        ..#....#..
+        ...#..#...
+        ..######..
+        .##.##.##.
+        ##########
+        #.######.#
+        #.#....#.#
+        ...##.##..
+    """, {'#': 'k'})
+    c.rect(13, 22, 18, 22, 'S')
+    for x in (8, 11, 14, 17, 20):
+        c.rect(x, 24, x + 1, 27, 'M')
+    c.outline()
+
+
+@icon('omasudo', ['system-lock-screen', 'Omasudo'], 'omarchy', 'Omasudo')
+def omasudo(c):
+    # accent padlock: grey shackle, keyhole in the body
+    c.ring(16, 11, 8, 4, 'w')
+    c.rect(8, 11, 24, 13, '.')
+    c.rect(8, 12, 11, 14, 'w'); c.rect(21, 12, 24, 14, 'w')
+    c.rrect(5, 13, 26, 28, 'A', 2)
+    c.bevel(['A'])
+    c.circle(16, 19, 2, 'K')
+    c.rect(15, 20, 16, 24, 'K')
+    c.outline()
+
+
+@icon('openbot', ['OpenBot', 'openbot-bin', 'openbot-appimage'], 'ai', 'OpenBot')
+def openbot(c):
+    # lilac robot head with two scribbled black eyes
+    c.vline(16, 4, 6, 'K')
+    c.rrect(3, 7, 28, 28, 'M', 5)
+    c.bevel(['M'])
+    for cx in (10, 21):
+        c.circle(cx, 17, 4, 'K')
+        c.px(cx - 2, 15, 'S')
+    c.outline()
+
+
+@icon('ai.lastrefuge.Overlook', ['overlook', 'Overlook'], 'media', 'Overlook')
+def overlook(c):
+    # dark disc, cream ring, a mountain ridge and an orange sun
+    c.circle(16, 16, 13, 'W')
+    c.circle(16, 16, 10, 'k')
+    c.line(7, 21, 13, 16, 'W', 2)
+    c.line(13, 16, 18, 20, 'W', 2)
+    c.line(18, 20, 22, 17, 'W', 2)
+    c.line(22, 17, 25, 20, 'W', 2)
+    c.circle(20, 11, 2, 'O')
+    c.outline()
+
+
+@icon('ai.storyteller.filmcraft', ['filmcraft', 'filmcraft-bin', 'FilmCraft'], 'media', 'FilmCraft')
+def filmcraft(c):
+    # purple disc with a white horned owl
+    c.circle(16, 16, 13, 'M')
+    c.bevel(['M'])
+    c.poly([(8, 5), (14, 9), (9, 11)], 'W')           # ear tufts
+    c.poly([(24, 5), (18, 9), (23, 11)], 'W')
+    c.ellipse(16, 20, 8, 9, 'W')                      # body / chest
+    c.ellipse(16, 13, 8, 6, 'W')                      # head
+    for y in (21, 24):
+        c.hline(11, 21, y, 'w')
+    c.circle(12, 13, 3, 'K'); c.circle(20, 13, 3, 'K')
+    c.circle(12, 13, 1, 'Y'); c.circle(20, 13, 1, 'Y')
+    c.poly([(15, 15), (17, 15), (16, 18)], 'O')       # beak
+    c.outline()
+
+
+@icon('fantasi', ['Fantasi'], 'audio', 'Fantasi')
+def fantasi(c):
+    # lilac equaliser bars riding a blue wave
+    for i, (y0, y1) in enumerate(((7, 16), (4, 18), (8, 17), (3, 19), (5, 15), (9, 14))):
+        x = 5 + i * 4
+        c.rect(x, y0, x + 2, y1, 'm')
+        c.vline(x + 2, y0, y1, 'M')
+    c.line(5, 23, 10, 25, 'B', 3)
+    c.line(10, 25, 16, 22, 'B', 3)
+    c.line(16, 22, 22, 25, 'B', 3)
+    c.line(22, 25, 27, 23, 'B', 3)
+    c.outline()
+
+
+@icon('flowtunes', ['Flowtunes'], 'audio', 'Flowtunes')
+def flowtunes(c):
+    # a mirrored waveform, lilac on the left fading to blue on the right
+    hs = (5, 9, 15, 21, 25, 19, 13, 8, 4)
+    for i, h in enumerate(hs):
+        x = 3 + i * 3
+        col = 'm' if i < 4 else ('b' if i > 4 else 'M')
+        c.rect(x, 16 - h // 2, x + 1, 16 + h // 2, col)
+    c.outline()
+
+
+@icon('folio', ['Folio'], 'system', 'Folio')
+def folio(c):
+    # purple folder, a pale sheet peeking out, blue front flap
+    c.rrect(3, 5, 28, 26, 'M', 2)
+    c.rect(3, 5, 12, 8, 'M')
+    c.bevel(['M'])
+    c.rect(6, 9, 25, 18, 'W')
+    c.hline(8, 20, 11, 'S'); c.hline(8, 16, 14, 'S')
+    c.rrect(3, 16, 28, 28, 'B', 2)
+    c.bevel(['B'])
+    c.hline(7, 12, 22, '6')
+    c.outline()
+
+
+@icon('io.github.tsouth89.Omakade', ['omakade', 'Omakade'], 'games', 'Omakade')
+def omakade(c):
+    # dark green cabinet, a cream card holding a play button
+    c.rrect(3, 3, 28, 28, '4', 5)
+    c.bevel(['4'])
+    c.rrect(7, 6, 24, 25, 'y', 2)
+    c.rrect(12, 9, 19, 22, 'k', 2)
+    c.tri((14, 12), (14, 19), (18, 15), 'C')
+    c.outline()
+
+
+@icon('omaview', ['Omaview', 'Media Viewer'], 'media', 'Media Viewer')
+def omaview(c):
+    # a lilac-framed picture with a play badge in the corner
+    c.rect(3, 4, 25, 22, 'b')
+    c.bevel(['b'])
+    c.rect(5, 6, 23, 20, 'B')
+    c.circle(10, 10, 2, 'm')
+    c.poly([(5, 20), (11, 13), (16, 20)], 'k')
+    c.poly([(11, 20), (17, 14), (23, 20)], 's')
+    c.circle(22, 22, 7, 'K')
+    c.circle(22, 22, 6, 'k')
+    c.tri((20, 19), (20, 25), (25, 22), 'B')
     c.outline()

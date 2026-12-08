@@ -835,7 +835,7 @@ def gitlab(c):
 
 # ================================================================ AI
 
-@icon('claude', ['claude-desktop', 'com.anthropic.claude', 'claude-desktop-bin', 'claude-ai', 'claude-code',
+@icon('claude', ['omarchy-agent-claude', 'org.omarchy.claude', 'claude-desktop', 'com.anthropic.claude', 'claude-desktop-bin', 'claude-ai', 'claude-code',
                  'io.github.aaddrick.claude-desktop'], 'web', 'Claude')
 def claude(c):
     import math
@@ -883,7 +883,7 @@ def perplexity(c):
     c.outline()
 
 
-@icon('deepseek', ['deepseek-harness', 'deepseek-chat', 'deepseek-harness-desktop', 'deepseek-desktop', 'deepseek-webapp', 'com.deepseek.chat'], 'web', 'DeepSeek')
+@icon('deepseek', ['omarchy-agent-dsh', 'org.omarchy.dsh', 'deepseek-harness', 'deepseek-chat', 'deepseek-harness-desktop', 'deepseek-desktop', 'deepseek-webapp', 'com.deepseek.chat'], 'web', 'DeepSeek')
 def deepseek(c):
     # the DeepSeek whale, tail flicked up
     c.ellipse(13, 18, 10.5, 8, 'B')
@@ -896,7 +896,7 @@ def deepseek(c):
     c.outline()
 
 
-@icon('copilot', ['microsoft-copilot', 'copilot-desktop', 'copilot-webapp', 'com.microsoft.Copilot'], 'web',
+@icon('copilot', ['omarchy-agent-copilot', 'org.omarchy.copilot', 'microsoft-copilot', 'copilot-desktop', 'copilot-webapp', 'com.microsoft.Copilot'], 'web',
       'Copilot')
 def copilot(c):
     # two interlocking ribbon halves split by an S-shaped seam
