@@ -246,7 +246,7 @@ def signed(c):
     c.outline()
 
 
-@icon('omasnap', ['camera-photo', 'org.gnome.Snapshot', 'snapshot', 'cheese', 'org.gnome.Cheese',
+@icon('omasnap', ['camera-photo', 'camera-photo-symbolic', 'org.gnome.Snapshot', 'snapshot', 'cheese', 'org.gnome.Cheese',
                   'camera-app', 'accessories-camera'], 'omarchy', 'Omasnap')
 def omasnap(c):
     c.rrect(9, 6, 18, 9, 's', 1)

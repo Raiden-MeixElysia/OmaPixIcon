@@ -37,7 +37,7 @@ def chatgpt_desktop(c):
     c.outline()
 
 
-@icon('codex', ['openai-codex', 'codex-desktop', 'com.openai.codex', 'codex-cli', 'codex-app'], AI, 'Codex')
+@icon('codex', ['omarchy-agent-codex', 'org.omarchy.codex', 'openai-codex', 'codex-desktop', 'com.openai.codex', 'codex-cli', 'codex-app'], AI, 'Codex')
 def codex(c):
     _cloud(c, 'B')
     c.bevel(['B'])
@@ -315,7 +315,7 @@ def trae(c):
     c.outline()
 
 
-@icon('kiro', ['kiro-bin', 'Kiro', 'kiro-ide', 'dev.kiro.Kiro', 'kiro-appimage'], AI, 'Kiro')
+@icon('kiro', ['omarchy-agent-kiro-cli', 'org.omarchy.kiro-cli', 'kiro-cli', 'kiro-bin', 'Kiro', 'kiro-ide', 'dev.kiro.Kiro', 'kiro-appimage'], AI, 'Kiro')
 def kiro(c):
     # chubby purple ghost
     c.circle(16, 13, 10, 'M')
@@ -377,7 +377,7 @@ def aider(c):
     c.outline()
 
 
-@icon('opencode', ['opencode-bin', 'opencode-ai', 'opencode-desktop', 'sst-opencode', 'opencode-cli'], AI,
+@icon('opencode', ['omarchy-agent-opencode', 'org.omarchy.opencode', 'ai.opencode', 'ai.opencode.desktop', 'opencode-bin', 'opencode-ai', 'opencode-desktop', 'sst-opencode', 'opencode-cli'], AI,
       'opencode')
 def opencode(c):
     # stacked open square frames of the opencode mark
@@ -499,7 +499,7 @@ def qwen(c):
     c.outline()
 
 
-@icon('kimi', ['kimi-webapp', 'kimi-desktop', 'moonshot-kimi', 'kimi.ai', 'kimi-cli'], AI, 'Kimi')
+@icon('kimi', ['omarchy-agent-kimi', 'org.omarchy.kimi', 'kimi-webapp', 'kimi-desktop', 'moonshot-kimi', 'kimi.ai', 'kimi-cli'], AI, 'Kimi')
 def kimi(c):
     c.rrect(3, 3, 28, 28, 'k', 5)
     c.bevel(['k'], dark=False)

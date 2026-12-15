@@ -1042,7 +1042,7 @@ def typora(c):
     c.outline()
 
 
-@icon('spotify', ['spotify-client', 'com.spotify.Client', 'spotify-launcher', 'spotify-adblock'],
+@icon('spotify', ['omarchy-spotify', 'spotify-client', 'com.spotify.Client', 'spotify-launcher', 'spotify-adblock'],
       'media', 'Spotify')
 def spotify(c):
     c.circle(16, 16, 13, 'G')

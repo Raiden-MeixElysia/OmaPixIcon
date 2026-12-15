@@ -638,3 +638,125 @@ def omaview(c):
     c.circle(22, 22, 6, 'k')
     c.tri((20, 19), (20, 25), (25, 22), 'B')
     c.outline()
+
+
+# ---- #12: Raiden-MeixElysia (Omarchy 4.6.1 agents, Plain, TuneD)
+
+@icon('omarchy-agent', ['org.omarchy.agent', 'omarchy-agent-picker', 'Agent'], 'omarchy', 'Agent')
+def omarchy_agent(c):
+    # accent robot head: antenna, visor, two happy ^ ^ eyes
+    c.vline(16, 3, 6, 'K')
+    c.circle(16, 4, 1.5, 'a')
+    c.rrect(5, 8, 26, 27, 'A', 6)
+    c.bevel(['A'])
+    c.rrect(8, 13, 23, 22, 'k', 3)
+    for x in (10, 18):
+        c.sprite(x, 16, """
+            .##.
+            #..#
+        """, {'#': 'a'})
+    c.rect(3, 15, 4, 20, 'A'); c.rect(27, 15, 28, 20, 'A')
+    c.outline()
+
+
+@icon('omarchy-agent-amp', ['org.omarchy.amp', 'amp-desktop', 'amp-desktop-bin', 'ampcode', 'amp-cli'], 'ai', 'Amp')
+def amp(c):
+    # blue tile carrying the lowercase "amp" wordmark
+    c.rrect(3, 6, 28, 25, 'B', 4)
+    c.bevel(['B'])
+    c.sprite(6, 11, """
+        WWWW..WWWWWWW..WWWW.
+        ...WW.WW.WW.WW.WW..WW
+        .WWWW.WW.WW.WW.WW..WW
+        WW.WW.WW.WW.WW.WW..WW
+        .WWWW.WW.WW.WW.WWWWW.
+        ...............WW....
+        ...............WW....
+    """)
+    c.outline()
+
+
+@icon('omarchy-agent-commandcode', ['org.omarchy.commandcode', 'commandcode', 'command-code'], 'ai', 'Command Code')
+def commandcode(c):
+    # the ⌘ key glyph: four loops joined by a square
+    for cx, cy in ((8.5, 8.5), (23.5, 8.5), (8.5, 23.5), (23.5, 23.5)):
+        c.circle(cx, cy, 5.5, 'B')
+        c.circle(cx, cy, 2, '.')
+    c.rect(11, 11, 21, 21, 'B')
+    c.rect(14, 14, 18, 18, '.')
+    c.bevel(['B'])
+    c.outline()
+
+
+@icon('omarchy-agent-devin', ['org.omarchy.devin', 'devin', 'devin-cli', 'Devin'], 'ai', 'Devin')
+def devin(c):
+    # three linked blue hexagons around a pale knot
+    def hexa(cx, cy, col):
+        c.poly([(cx - 6, cy), (cx - 3, cy - 5), (cx + 3, cy - 5),
+                (cx + 6, cy), (cx + 3, cy + 5), (cx - 3, cy + 5)], col)
+    for cx, cy in ((19, 8), (9, 16), (19, 24)):
+        hexa(cx, cy, 'B')
+    c.bevel(['B'])
+    for cx, cy in ((19, 8), (9, 16), (19, 24)):
+        c.line(cx, cy, 15, 16, '6', 2)
+    c.circle(15, 16, 2.5, 'b')
+    c.outline()
+
+
+@icon('omarchy-agent-omp', ['org.omarchy.omp', 'oh-my-pi', 'omp'], 'ai', 'Oh My Pi')
+def oh_my_pi(c):
+    # a bold blue π with a kicked-out right leg
+    c.rect(3, 4, 28, 10, 'B')
+    c.rect(7, 11, 12, 27, 'B')
+    c.rect(19, 11, 24, 24, 'B')
+    c.rect(21, 24, 28, 27, 'B')
+    c.bevel(['B'])
+    c.hline(4, 27, 4, 'b')
+    c.outline()
+
+
+@icon('plain', ['Plain', 'org.omarchy.plain', 'omarchy-launch-editor'], 'omarchy', 'Text Editor')
+def plain(c):
+    # a dark page of code lines, a lilac text cursor after the last one
+    c.rrect(4, 3, 27, 28, 'k', 2)
+    c.bevel(['k'])
+    rows = ((7, 2, 4, 'S'), (11, 6, 10, 'B'), (15, 2, 7, 'B'), (19, 6, 9, 'S'))
+    for y, x0, n, col in rows:
+        c.rect(5 + x0, y, 5 + x0 + n, y + 1, col)
+        c.rect(5 + x0 + n + 2, y, min(24, 5 + x0 + n + 7), y + 1, 'b' if col == 'B' else 'w')
+    c.rect(7, 23, 12, 24, 'B')
+    c.rect(15, 22, 15, 25, 'm')
+    c.hline(14, 16, 22, 'm'); c.hline(14, 16, 25, 'm')
+    c.outline()
+
+
+@icon('tuned', ['tuned-gui', 'TuneD', 'com.redhat.tuned'], 'system', 'TuneD')
+def tuned(c):
+    # cyan stopwatch whose face holds a grey gear, a white wrench across it
+    c.rect(13, 3, 19, 4, 'C')
+    c.rect(15, 5, 17, 6, '5')
+    c.line(23, 6, 25, 8, 'C', 2)
+    c.circle(16, 17, 11, 'C')
+    c.bevel(['C'])
+    c.circle(16, 17, 8.5, 'k')
+    c.rect(15, 10, 17, 24, 's')
+    c.rect(9, 16, 23, 18, 's')
+    for x, y in ((11, 12), (20, 12), (11, 21), (20, 21)):
+        c.rect(x, y, x + 1, y + 1, 's')
+    c.circle(16, 17, 5, 's')
+    c.circle(16, 17, 2, 'k')
+    c.line(8, 25, 19, 14, 'w', 2)
+    c.circle(21, 12, 3, 'w')
+    c.rect(22, 10, 24, 11, 'k')
+    c.px(22, 12, 'k')
+    c.outline()
+
+
+@icon('system-reboot', ['system-restart', 'system-reboot-symbolic', 'view-refresh-system'], 'system', 'Reboot')
+def system_reboot(c):
+    # green disc with a white restart arrow curling round to the top
+    c.circle(16, 16, 12.5, 'G')
+    c.bevel(['G'])
+    c.arc(16, 16, 8, 5.5, 300, 250, 'W')
+    c.tri((17, 4), (17, 13), (23, 8), 'W')
+    c.outline()

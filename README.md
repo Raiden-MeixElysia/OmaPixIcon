@@ -2,7 +2,7 @@
 
 # OmaPixIcon
 
-**[Open the live gallery →](https://raiden-meixelysia.github.io/OmaPixIcon/)** Browse all 1,930 icons, switch between 25 palettes and inspect each pixel.
+**[Open the live gallery →](https://raiden-meixelysia.github.io/OmaPixIcon/)** Browse all 1,938 icons, switch between 25 palettes and inspect each pixel.
 
 <p align="center"><a href="https://raiden-meixelysia.github.io/OmaPixIcon/"><img src="docs/gallery.png" alt="The OmaPix gallery with CRT scanlines on" width="100%"></a></p>
 
@@ -76,7 +76,7 @@ curl -fsSL https://raw.githubusercontent.com/Raiden-MeixElysia/OmaPixIcon/main/i
 
 Every application that ships with Omarchy 4.5 (Hype, Monologue, Gliff, Signed,
 Omasnap, Omacut, Omawrite, Aether, the default web apps, LibreOffice …), plus
-about 1,900 icons in total (7,300+ icon names): the most-used Linux apps across browsers, chat, dev tools,
+about 1,900 icons in total (7,500+ icon names): the most-used Linux apps across browsers, chat, dev tools,
 terminals, media, graphics, games and system utilities, plus a pixel *places*
 set (folders, home, trash, drives), Chinese apps (WeChat, QQ, Feishu/Lark, DingTalk, WPS, Bilibili, Kimi, Doubao, the deepin/UOS suite …), AI desktops (Claude, ChatGPT, DeepSeek, Cherry Studio, LM Studio, Ollama …), and the KDE, GNOME, XFCE and elementary catalogues. Anything not
 covered falls back to your Omarchy Yaru variant.
