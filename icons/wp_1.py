@@ -630,14 +630,23 @@ def dingtalk(c):
     c.outline()
 
 
-@icon('bytedance-feishu', ['lark-bin', 'com.larksuite.Lark', 'bytedance-lark', 'com.ss.lark', 'feishu-electron', 'lark-global', 'larksuite', 'feishu', 'lark', 'bytedance-feishu-stable', 'com.bytedance.feishu', 'feishu-bin',
-                           'larksuite'], 'chat', 'Feishu / Lark')
+@icon('bytedance-feishu', ['com.ss.lark', 'feishu-electron', 'feishu', 'bytedance-feishu-stable', 'com.bytedance.feishu', 'feishu-bin'], 'chat', 'Feishu')
 def feishu(c):
     # the swooping Lark bird: cyan wing, blue body, teal tail
-    c.poly([(5, 5), (17, 5), (22, 14), (15, 17)], 'C')
-    c.poly([(3, 14), (11, 18), (19, 21), (28, 12), (24, 23), (16, 27), (8, 25)], 'B')
-    c.poly([(19, 16), (29, 10), (25, 19)], '6')
-    c.bevel(['C', 'B', '6'])
+    _lark_bird(c, 'C', 'B', '6')
+
+
+@icon('bytedance-lark', ['lark', 'lark-bin', 'lark-global', 'larksuite', 'larksuite-bin', 'com.larksuite.Lark', 'bytedance-lark-stable'], 'chat', 'Lark')
+def lark(c):
+    # Both apps ship the same logo; pink and purple tell Lark from Feishu when they sit side by side.
+    _lark_bird(c, 'P', 'M', '7')
+
+
+def _lark_bird(c, wing, body, tail):
+    c.poly([(5, 5), (17, 5), (22, 14), (15, 17)], wing)
+    c.poly([(3, 14), (11, 18), (19, 21), (28, 12), (24, 23), (16, 27), (8, 25)], body)
+    c.poly([(19, 16), (29, 10), (25, 19)], tail)
+    c.bevel([wing, body, tail])
     c.outline()
 
 
