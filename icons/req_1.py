@@ -246,8 +246,8 @@ def hplip(c):
 
 # ---- #5: Raiden-MeixElysia
 
-@icon('cindy', ['com.xd.cindy', 'com.xd.cindy.user', 'com.xd.cindy.user.h69297e92b23bcb60', 'Cindy',
-                'cindy-user'], 'dev', 'Cindy')
+@icon('cindy', ['com.xd.cindy', 'com.xd.cindy.user', 'com.xd.cindy.user.h69297e92b23bcb60',
+                'com.xd.cindy.user.h8609ee36a00658b1', 'Cindy', 'cindy-user'], 'dev', 'Cindy')
 def cindy(c):
     # dark-haired girl on a red disc, black cat peeking from the lower left
     c.circle(16, 16, 13, 'R')
