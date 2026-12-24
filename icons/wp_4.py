@@ -345,6 +345,19 @@ def sparrow(c):
     c.outline()
 
 
+@icon('nault', ['Nault', 'nault-bin'], 'finance', 'Nault')
+def nault(c):
+    # Nano wallet: three joined blue dots and a separate light one
+    c.rect(9, 7, 23, 11, 'B')
+    c.rect(21, 9, 25, 23, 'B')
+    for x, y in ((9, 9), (23, 9), (23, 23)):
+        c.circle(x, y, 5.5, 'B')
+    c.bevel(['B'], light=False)
+    c.circle(9, 23, 5.5, 'b')
+    c.bevel(['b'])
+    c.outline()
+
+
 # ================================================================ shopping
 
 @icon('amazon', ['amazon-webapp', 'amazon.com', 'com.amazon.Amazon', 'amazon-shopping'], 'shop', 'Amazon')
