@@ -760,3 +760,21 @@ def system_reboot(c):
     c.arc(16, 16, 8, 5.5, 300, 250, 'W')
     c.tri((17, 4), (17, 13), (23, 8), 'W')
     c.outline()
+
+
+@icon('ai.lody.desktop', ['lodyDesktop', 'lody', 'Lody', 'lody-desktop'], 'ai', 'Lody')
+def lody(c):
+    # a tilted jellyfish: teal bell, blue underside, wavy tentacles trailing lower left
+    def tentacle(pts, tip):
+        for i, (a, b) in enumerate(zip(pts, pts[1:])):
+            c.line(*a, *b, 'B' if i >= tip else 'c', 2)
+    tentacle([(13, 14), (10, 17), (5, 18), (4, 21)], 2)
+    tentacle([(17, 15), (14, 20), (10, 22), (9, 26)], 2)
+    tentacle([(20, 16), (19, 21), (16, 24), (15, 27)], 2)
+    tentacle([(24, 17), (23, 21), (25, 24), (22, 27)], 2)
+    c.poly([(8, 13), (8, 10), (11, 6), (15, 4), (20, 4), (25, 7), (28, 12), (28, 17), (26, 19), (23, 18)], 'C')
+    c.bevel(['C'])
+    c.poly([(11, 13), (13, 10), (17, 8), (21, 10), (24, 14), (24, 17)], 'B')
+    c.hline(16, 18, 9, 'b')
+    c.pixels([(14, 10), (15, 10)], 'b')
+    c.outline()
