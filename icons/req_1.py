@@ -778,3 +778,18 @@ def lody(c):
     c.hline(16, 18, 9, 'b')
     c.pixels([(14, 10), (15, 10)], 'b')
     c.outline()
+
+
+@icon('fyi.fortime.Fcitx5Osk', ['fcitx5-osk', 'fcitx5-osk-git'], 'system', 'Fcitx 5 Osk')
+def fcitx5_osk(c):
+    # a dark disc with a thin white rim, "OSK" over a white keyboard
+    c.circle(16, 16, 13, 'W')
+    c.circle(16, 16, 12, 'k')
+    c.text(11, 7, 'OSK', 'W', font=3)
+    c.rrect(8, 14, 24, 22, 'W', 1)
+    for x in range(10, 23, 2):
+        c.px(x, 16, 'k')
+    for x in range(11, 22, 2):
+        c.px(x, 18, 'k')
+    c.hline(12, 20, 20, 'k')
+    c.outline()
